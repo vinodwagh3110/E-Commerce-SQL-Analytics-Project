@@ -1,0 +1,28 @@
+🔹 Basic
+1.List all customers who are from Delhi.
+2.Show all orders placed in March 2023.
+3.Find the total number of customers.
+4.Get the total sales amount from the Orders table.
+5.Show unique product categories.
+
+🔹 Intermediate
+
+6.Find the total revenue by each customer.
+7.Show the number of orders placed per city.
+8.Find customers who have placed more than 1 order.
+9.Get the average order amount.
+10.List the top 3 highest value orders.
+
+🔹 Advanced
+
+11.Show the monthly sales trend (year-month, total sales).
+12.Find the most popular product (by total quantity sold).
+13.Identify the customer with the highest lifetime value (total spend).
+14.Show the repeat customers (more than 1 Delivered order).
+15.Get the Cancelled vs Delivered order counts.
+
+🔹 Expert (Data Analyst Level)
+
+16.Using a window function, rank customers by total spending.
+17.Find the cumulative sales (running total) by order_date.
+18.Get the average order value per city.
